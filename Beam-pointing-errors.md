@@ -4,4 +4,6 @@ In some instruments this difference is corrected for onboard during data acquisi
 
 ![\frac{1}{2\sin\delta\theta} = \frac{1}{2\sin\theta_0} - \Bigg(\frac{\cos\theta_0}{2\sin^2\theta_0}\Bigg)\delta\theta + \Bigg(\frac{1}{2\sin\theta_0} + \frac{\cos^2\theta_0}{\sin^3\theta_0}\Bigg)\delta\theta^2 + \text{ord}(\delta\theta^3)](https://latex.codecogs.com/svg.latex?\fn_cm&space;\frac{1}{2\sin\delta\theta}&space;=&space;\frac{1}{2\sin\theta_0}&space;-&space;\Bigg(\frac{\cos\theta_0}{2\sin^2\theta_0}\Bigg)\delta\theta&space;&plus;&space;\Bigg(\frac{1}{2\sin\theta_0}&space;&plus;&space;\frac{\cos^2\theta_0}{\sin^3\theta_0}\Bigg)\delta\theta^2&space;&plus;&space;\text{ord}(\delta\theta^3))
 
-and to the vertical velocity (from beams 1-4) as...
+and to the vertical velocity (from beams 1-4) as
+
+![\frac{1}{2\cos\delta\theta} = \frac{1}{2\cos\theta_0} + \Bigg(\frac{\sin\theta_0}{2\cos^2\theta_0}\Bigg)\delta\theta + \Bigg(\frac{1}{2\cos\theta_0} + \frac{\sin^2\theta_0}{\cos^3\theta_0}\Bigg)\delta\theta^2 + \text{ord}(\delta\theta^3)](https://latex.codecogs.com/svg.latex?\fn_cm&space;\frac{1}{2\cos\delta\theta}&space;=&space;\frac{1}{2\cos\theta_0}&space;&plus;&space;\Bigg(\frac{\sin\theta_0}{2\cos^2\theta_0}\Bigg)\delta\theta&space;&plus;&space;\Bigg(\frac{1}{2\cos\theta_0}&space;&plus;&space;\frac{\sin^2\theta_0}{\cos^3\theta_0}\Bigg)\delta\theta^2&space;&plus;&space;\text{ord}(\delta\theta^3))
