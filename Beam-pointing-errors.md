@@ -1,3 +1,7 @@
 Differences between the nominal and actual beam orientations can be introduced during the manufacturing process of an ADCP. Can these differences introduce significant errors in the data?
 
-In some instruments this difference is corrected for onboard during data acquisition if the user programs the ADCP to log velocities in instrument-, ship- or Earth-coordinates upon deployment. However, if the data is in beam coordinates, an error ![\delta\theta \equiv \theta - \theta_0](https://latex.codecogs.com/svg.latex?\fn_jvn&space;\delta\theta&space;\equiv&space;\theta&space;-&space;\theta_0)
+In some instruments this difference is corrected for onboard during data acquisition if the user programs the ADCP to log velocities in instrument-, ship- or Earth-coordinates upon deployment. However, if the data is in beam coordinates, an error ![\delta\theta \equiv \theta - \theta_0](https://latex.codecogs.com/svg.latex?\fn_jvn&space;\delta\theta&space;\equiv&space;\theta&space;-&space;\theta_0) will propagate to the horizontal velocities as ...
+
+![\frac{1}{2\sin\delta\theta} = \frac{1}{2\sin\theta_0} - \Bigg(\frac{\cos\theta_0}{2\sin^2\theta_0}\Bigg)\delta\theta + \Bigg(\frac{1}{2\sin\theta_0} + \frac{\cos^2\theta_0}{\sin^3\theta_0}\Bigg)\delta\theta^2 + \text{ord}(\delta\theta^3)](https://latex.codecogs.com/svg.latex?\fn_cm&space;\frac{1}{2\sin\delta\theta}&space;=&space;\frac{1}{2\sin\theta_0}&space;-&space;\Bigg(\frac{\cos\theta_0}{2\sin^2\theta_0}\Bigg)\delta\theta&space;&plus;&space;\Bigg(\frac{1}{2\sin\theta_0}&space;&plus;&space;\frac{\cos^2\theta_0}{\sin^3\theta_0}\Bigg)\delta\theta^2&space;&plus;&space;\text{ord}(\delta\theta^3))
+
+and to the vertical velocity (from beams 1-4) as...
