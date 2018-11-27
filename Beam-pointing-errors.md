@@ -10,7 +10,7 @@ and to the vertical velocity (calculated from beams 1-4) as
 
 For example, an inclination error of ![](https://latex.codecogs.com/svg.latex?\fn_cm&space;1^\degree) introduces an error of 3.4% in ![](https://latex.codecogs.com/svg.latex?\fn_cm&space;u) and ![](https://latex.codecogs.com/svg.latex?\fn_cm&space;v) and an error of 0.8% in ![](https://latex.codecogs.com/svg.latex?\fn_cm&space;w).
 
-The actual installed inclination of the beams is usually measured in the fabrication process, and a corrected version of the beam-to-instrument transformation matrix may be saved to the firmware. __If the values in the instrument's matrix do not match the nominal ones, the _instrument's matrix_ should be used when converting velocities in beam to instrument coordinates.__
+The actual installed inclination of the beams is usually measured in the fabrication process, and a corrected version of the beam-to-instrument transformation matrix may be saved to the ADCP's firmware. __If the values in the instrument's matrix do not match the nominal ones, the _instrument's matrix_ should be used when converting velocities in beam to instrument coordinates__ instead of the matrix with zero inclination error.
 
 As an example, the beam-to-instrument transformation matrix of some Nortek Signature1000 data is
 
@@ -25,4 +25,4 @@ ans =
          0    0.5518         0    0.5518 ----> vz velocity (from beams 2 and 4)
 ```
 
-At the numerical precision reported here, the ```0.5518``` entries are only 0.018% different to the nominal ones (![](https://latex.codecogs.com/svg.latex?\fn_cm&space;1/(2\sin&space;25^{\degree})&space;=&space;0.5517)), which would only introduce a negligible error of about 0.1 mm/s.
+At the numerical precision reported here, the ```0.5518``` entries are only 0.018% different from the nominal ones (![](https://latex.codecogs.com/svg.latex?\fn_cm&space;1/(2\sin&space;25^{\degree})&space;=&space;0.5517)), which would only introduce a negligible error of about 0.1 mm/s.
