@@ -25,4 +25,4 @@ ans =
          0    0.5518         0    0.5518 ----> vz velocity (from beams 2 and 4)
 ```
 
-At the numerical precision reported here, the ```0.5518``` entries are only 0.018% different from the nominal ones (![](https://latex.codecogs.com/svg.latex?\fn_cm&space;1/(2\sin&space;25^{\degree})&space;=&space;0.5517)), which would only introduce a negligible error of about 0.1 mm/s.
+At the numerical precision reported here, the ```0.5518``` entries are only 0.018% different from the nominal ones (![](https://latex.codecogs.com/svg.latex?\fn_cm&space;1/(2\sin&space;25^{\degree})&space;=&space;0.5517)), which would only introduce a negligible (often smaller than the velocity data resolution) error of about 0.1 mm/s.
