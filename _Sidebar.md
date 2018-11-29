@@ -1,2 +1,3 @@
-coordinate transformations
-beam pointing errors
+Coordinate transformations
+Beam pointing errors
+Quality controlling
